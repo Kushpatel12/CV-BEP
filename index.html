@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en" data-theme="violet">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kush Patel — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-wrap">
+        <a class="brand" href="#">Kush Patel</a>
+        <div class="tagline">Software Developer — Jain University</div>
+      </div>
+      <div class="header-controls">
+        <div class="theme-palette" aria-hidden="true">
+          <button class="theme-btn" data-theme="violet" title="Violet theme" style="--dot:#7c3aed"></button>
+          <button class="theme-btn" data-theme="teal" title="Teal theme" style="--dot:#06b6d4"></button>
+          <button class="theme-btn" data-theme="sunset" title="Sunset theme" style="--dot:#ff7a59"></button>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+      <nav class="site-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-card-profile reveal">
+          <div class="avatar">KP</div>
+          <div class="profile-info">
+            <h1>Hi, I'm <span>Kush Patel</span></h1>
+            <p class="lead">Software developer based at Jain University. I build responsive, accessible web apps and delightful user experiences.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#projects">See projects</a>
+              <a class="btn ghost" href="#contact">Contact me</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-contact-card reveal">
+          <div class="card-top">
+            <h3>Contact</h3>
+            <div class="contact-badges">
+              <span class="badge">Jain University</span>
+              <span class="badge">Software Dev</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <p><strong>Phone:</strong> <a href="tel:+91786593056">+91 78659 3056</a></p>
+            <p><strong>Email:</strong> <a href="mailto:kushpatel2345@gmail.com">kushpatel2345@gmail.com</a></p>
+            <p><strong>Location:</strong> Jain University</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2 class="section-title reveal">About</h2>
+      <p class="reveal">I'm a software developer with experience in building modern web applications. I enjoy learning new technologies, solving problems, and collaborating on meaningful projects.</p>
+    </section>
+
+    <section id="skills" class="section container">
+      <h2 class="section-title reveal">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill reveal"><strong>Software Development</strong><span>Architecture, testing, best practices</span></div>
+        <div class="skill reveal"><strong>Web Development</strong><span>HTML, CSS, JavaScript, React</span></div>
+        <div class="skill reveal"><strong>Backend</strong><span>Node.js, Express, REST APIs</span></div>
+        <div class="skill reveal"><strong>Databases</strong><span>SQL, MongoDB</span></div>
+        <div class="skill reveal"><strong>Tools</strong><span>Git, Docker, CI</span></div>
+        <div class="skill reveal"><strong>Soft Skills</strong><span>Problem solving, communication</span></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="projects-grid">
+        <article class="project reveal">
+          <h3>Project One</h3>
+          <p>Responsive web app — built with HTML, CSS and JavaScript. (Demo placeholder)</p>
+        </article>
+        <article class="project reveal">
+          <h3>Project Two</h3>
+          <p>API backend — Node.js/Express. (Demo placeholder)</p>
+        </article>
+        <article class="project reveal">
+          <h3>Project Three</h3>
+          <p>Full-stack app with authentication. (Demo placeholder)</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container contact-section">
+      <h2 class="section-title reveal">Get in touch</h2>
+      <div class="contact-grid">
+        <form class="contact-form reveal" action="mailto:kushpatel2345@gmail.com" method="post" enctype="text/plain">
+          <label>Name<input type="text" name="name" placeholder="Your name" required></label>
+          <label>Email<input type="email" name="email" placeholder="Your email" required></label>
+          <label>Message<textarea name="message" rows="5" placeholder="Message"></textarea></label>
+          <button class="btn" type="submit">Send</button>
+        </form>
+        <aside class="contact-info reveal">
+          <h3>Quick contact</h3>
+          <p><strong>Phone:</strong> <a href="tel:+91786593056">+91 78659 3056</a></p>
+          <p><strong>Email:</strong> <a href="mailto:kushpatel2345@gmail.com">kushpatel2345@gmail.com</a></p>
+          <p><strong>Location:</strong> Jain University</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Kush Patel — Built with care.</p>
+      <nav>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
